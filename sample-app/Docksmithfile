@@ -1,0 +1,8 @@
+FROM python:3.11-alpine
+WORKDIR /app
+ENV GREETING=Hello
+ENV TARGET=World
+ENV APP_MODE=production
+COPY app.py /app/app.py
+RUN chmod +x /app/app.py
+CMD ["/usr/local/bin/python", "/app/app.py"]
