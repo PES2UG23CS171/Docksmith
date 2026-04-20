@@ -1,0 +1,14 @@
+# Compiled binary
+docksmith
+
+# Kiro spec files (AI-generated, not source)
+.kiro/
+
+# AI build prompt
+DOCKSMITH_AI_PROMPT.md
+
+# Downloaded Docker image tars
+*.tar
+
+# Go build cache
+*.test
